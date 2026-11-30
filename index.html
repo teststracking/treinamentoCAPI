@@ -120,6 +120,18 @@
       document.getElementById('storage-status').textContent = msgStatus;
     }
 
+     // 0. Evento page_view (dispara no load da página e no botão "page_view")
+    function dispararPageView() {
+      const payload = {
+        event: 'page_view',
+        event_id: gerarEventId(),
+        timestamp: gerarTimestamp(),
+      };
+
+      window.dataLayer.push(payload);
+      atualizarVisor(payload);
+    }
+
     // 1. Evento add_to_cart (chamado pelo botão "add_to_cart")
     function dispararAddToCart() {
       window.dataLayer.push({ ecommerce: null });
@@ -226,6 +238,10 @@
       localStorage.removeItem('user_data');
       document.getElementById('storage-status').textContent = '✗ Chave "user_data" removida do localStorage.';
     }
+
+     // Dispara page_view automaticamente ao carregar a página
+    window.addEventListener('DOMContentLoaded', dispararPageView());
+
   </script>
 
 </body>
