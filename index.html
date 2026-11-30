@@ -3,7 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Teste de DataLayer - GA4</title>
+  <title>Treinamento CAPI</title>
+
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WP9F8BG6"></script>
+	<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+	</script>
+
+
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -97,12 +106,9 @@
 <body>
 
   <div class="card">
-    <h1>Ambiente de Testes - GA4 DataLayer</h1>
-    <p>O <code>dataLayer.push</code> está interceptado para injetar automaticamente <code>event_timestamp</code> e <code>global_event_id</code> em todos os eventos.</p>
+    <h1>Treinamento CAPI</h1>
 
     <div class="buttons">
-      <!-- Botão page_view disparando page_view -->
-      <button class="btn-pageview" onclick="dispararPageView()">page_view</button>
 
       <!-- Botão login disparando add_to_cart -->
       <button class="btn-login" onclick="dispararAddToCart()">login</button>
@@ -241,7 +247,7 @@
     }
 
     // Dispara page_view automaticamente ao carregar a página
-    window.addEventListener('DOMContentLoaded', dispararPageView);
+    window.addEventListener('DOMContentLoaded', dispararPageView());
   </script>
 
 </body>
