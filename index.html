@@ -176,17 +176,18 @@
     // 2. Evento login com user_data e salvamento no localStorage (chamado pelo botão "add_to_cart")
     function dispararLogin() {
       const userData = {
-        email: "jsmith@example.com",
-        firstName: "john",
-        lastName: "smith",
-        phone: "5516997659876",
-        birthdate: "19910526",
-        gender: "f",
-        city: "menlopark",
-        state: "ca",
-        postalCode: "13290560",
+        em: "jsmith@example.com",
+        fn: "john",
+        ln: "smith",
+        ph: "5516997659876",
+        db: "19910526",
+        ge: "f",
+        ct: "menlopark",
+        st: 'ca',
+        street: '123 Main St',
+        zp: "13290560",
         country: "us",
-        user_id: "6f9c191c-513f-4fdf-bb2c-3541dc61af38"
+        external_id: "6f9c191c-513f-4fdf-bb2c-3541dc61af38"
       };
 
       localStorage.setItem('user_data', JSON.stringify(userData));
