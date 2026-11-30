@@ -121,7 +121,7 @@
       
       const payload = {
         event: 'add_to_cart',
-        event_id: gerarEventId(),
+        //event_id: gerarEventId(),
         ecommerce: {
           currency: 'BRL',
           value: 149.90,
@@ -165,7 +165,7 @@
 
       const payload = {
         event: 'login',
-        event_id: gerarEventId(),
+        //event_id: gerarEventId(),
         method: 'Email',
         user_data: userData
       };
@@ -180,23 +180,30 @@
 
       const payload = {
         event: 'purchase',
-        event_id: gerarEventId(),
+        //event_id: gerarEventId(),
         ecommerce: {
           transaction_id: 'T_' + Math.floor(Math.random() * 100000),
-          value: 149.90,
+          value: 239.60, // 149.90 (1x) + 89.70 (3x 29.90)
           tax: 15.00,
           shipping: 10.00,
           currency: 'BRL',
           coupon: 'TESTE10',
           items: [
             {
-              item_id: 'ID_12345',
-              item_variant: 'SKU_12345',
+              item_id: 'SKU_12345',
               item_name: 'Camiseta Básica Teste',
               item_brand: 'Marca Teste',
               item_category: 'Vestuário',
               price: 149.90,
               quantity: 1
+            },
+            {
+              item_id: 'SKU_67890',
+              item_name: 'Meia Esportiva Cano Médio',
+              item_brand: 'Marca Teste',
+              item_category: 'Acessórios',
+              price: 29.90,
+              quantity: 3
             }
           ]
         }
