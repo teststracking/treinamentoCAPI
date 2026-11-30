@@ -132,7 +132,6 @@
     function atualizarVisor(payload, msgStatus = '') {
       document.getElementById('log').textContent = JSON.stringify(payload, null, 2);
       document.getElementById('storage-status').textContent = msgStatus;
-      console.log('dataLayer atual:', window.dataLayer);
     }
 
     // 0. Evento page_view (dispara no load da página e no botão "page_view")
